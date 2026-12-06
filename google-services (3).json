@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "378045812680",
+    "project_id": "soundgalaxy1-879d7",
+    "storage_bucket": "soundgalaxy1-879d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378045812680:android:b8fbbbcfb9581bf64a3afd",
+        "android_client_info": {
+          "package_name": "com.soundgalaxy.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378045812680-h6k6o8nus0snp7i9ksjs3rhl17e5mniq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.soundgalaxy.app",
+            "certificate_hash": "3365432c0439cc781ddd22d05549d35e6cbbe825"
+          }
+        },
+        {
+          "client_id": "378045812680-1184rdmtbp20ha05glsbvabcqmivfhc0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLlCXnLPoaxkMUUb9PXQ8AomX8ngZeZ4I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378045812680-1184rdmtbp20ha05glsbvabcqmivfhc0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
